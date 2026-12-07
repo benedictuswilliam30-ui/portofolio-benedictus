@@ -1,0 +1,280 @@
+/* =========================================
+   CV PAGE
+========================================= */
+
+.cv-hero {
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 140px 0 70px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cv-hero::before {
+  content: "";
+  position: absolute;
+
+  width: 450px;
+  height: 450px;
+
+  top: -220px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  background: var(--color-primary-light);
+
+  filter: blur(120px);
+
+  opacity: 0.45;
+
+  pointer-events: none;
+}
+
+.cv-hero-content {
+  position: relative;
+  z-index: 1;
+
+  max-width: 800px;
+
+  margin: 0 auto;
+}
+
+.cv-hero .section-eyebrow {
+  justify-content: center;
+}
+
+.cv-hero h1 {
+  margin: 22px 0;
+
+  color: var(--color-text);
+
+  font-family: var(--font-heading);
+
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+
+  line-height: 1.1;
+}
+
+.cv-hero p {
+  margin: 0 auto;
+
+  color: var(--color-text-muted);
+
+  font-size: 1rem;
+
+  line-height: 1.8;
+}
+
+/* =========================================
+   CV PREVIEW
+========================================= */
+
+.cv-preview-section {
+  padding: 20px 0 70px;
+}
+
+.cv-document-wrapper {
+  width: 100%;
+
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  padding: 14px;
+
+  background: var(--color-bg-card);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-xl);
+
+  box-shadow: var(--shadow-card);
+
+  overflow: hidden;
+}
+
+.cv-document {
+  display: block;
+
+  width: 100%;
+
+  height: 1100px;
+
+  border: none;
+
+  border-radius: var(--radius-lg);
+
+  background: #ffffff;
+}
+
+/* =========================================
+   DOWNLOAD SECTION
+========================================= */
+
+.cv-download-section {
+  padding: 0 0 90px;
+}
+
+.cv-download-card {
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  padding: 38px 42px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 30px;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-xl);
+
+  background: var(--color-bg-secondary);
+
+  box-shadow: var(--shadow-card);
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.cv-download-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  right: -90px;
+  bottom: -120px;
+
+  border-radius: 50%;
+
+  background: var(--color-purple-light);
+
+  filter: blur(60px);
+
+  opacity: 0.55;
+
+  pointer-events: none;
+}
+
+.cv-download-content {
+  position: relative;
+
+  z-index: 1;
+}
+
+.cv-download-content h2 {
+  margin: 14px 0 8px;
+
+  color: var(--color-text);
+
+  font-family: var(--font-heading);
+
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+
+  line-height: 1.2;
+}
+
+.cv-download-content p {
+  margin: 0;
+
+  color: var(--color-text-muted);
+
+  line-height: 1.7;
+}
+
+.cv-download-button {
+  position: relative;
+
+  z-index: 1;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  flex-shrink: 0;
+
+  white-space: nowrap;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .cv-document {
+    height: 950px;
+  }
+
+  .cv-download-card {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .cv-download-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .cv-hero {
+    min-height: 300px;
+
+    padding: 120px 0 55px;
+  }
+
+  .cv-hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .cv-hero p {
+    font-size: 0.9rem;
+  }
+
+  .cv-preview-section {
+    padding-top: 10px;
+  }
+
+  .cv-document-wrapper {
+    padding: 8px;
+
+    border-radius: var(--radius-lg);
+  }
+
+  .cv-document {
+    height: 700px;
+
+    border-radius: var(--radius-md);
+  }
+
+  .cv-download-section {
+    padding-bottom: 60px;
+  }
+
+  .cv-download-card {
+    padding: 28px 22px;
+  }
+
+  .cv-download-content h2 {
+    font-size: 1.8rem;
+  }
+}
